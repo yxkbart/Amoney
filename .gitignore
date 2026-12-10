@@ -1,0 +1,33 @@
+# Python 与虚拟环境
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 敏感配置（保留示例模板）
+.env
+.env.*
+!.env.example
+
+# 本地数据仓库、行情缓存与运行锁文件
+data_store/
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite3
+*.db
+*.parquet
+.portfolio_ledger.lock
+
+# 个人实盘账本（默认排除以防误公开；如需在私有仓库中备份，可注释掉以下两行）
+portfolio.md
+trade_log.md
+
+# 编辑器与系统临时文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,34 @@
+[project]
+name = "amoney-quant"
+version = "0.1.0"
+description = "纯本地轻量融合量化选股与 AI 研判系统"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "pandas>=2.2,<3.0",
+    "numpy>=1.26,<3.0",
+    "pyarrow>=17.0",
+    "duckdb>=1.1",
+    "pydantic>=2.8",
+    "pydantic-settings>=2.4",
+    "akshare>=1.15",
+    "baostock>=0.8.9",
+    "adata>=2.8",
+    "czsc==1.0.2",
+    "openai>=1.50",
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+    "httpx>=0.27",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
